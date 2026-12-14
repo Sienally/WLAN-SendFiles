@@ -1,0 +1,10 @@
+# 缓存
+__pycache__/
+.venv/
+build/
+dist/
+
+
+# 没用文件夹
+files/
+upload/
