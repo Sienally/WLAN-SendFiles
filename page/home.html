@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>局域网互传页面</title>
+    <link rel="icon" href="/page/ciallo.png" type="image/x-icon">
+    <link rel="stylesheet" href="/page/style.css">
+</head>
+<body>
+    <h1>局域网互传页面</h1>
+    <div id="box">
+        <h2>文件列表<h2>
+        <div id="line"></div>
+        <!-- 占位, 这里要放a标签 -->
+    </div>
+
+    <h2 id="uploadFile">上传文件</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label>
+            选择文件
+            <input type="file" name="files" hidden required multiple>
+        </label>
+        <div id="fileName"></div>
+        <span id="tip"></span>
+        <button type="submit">上传</button>
+    </form>
+
+    <script src="/page/script.js"></script>
+</body>
+</html>
